@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h1>Temperature Converter</h1>
+        <input type="number" name="temper" id="textbox" placeholder="0"><br>
+
+        <!-- From dropdown -->
+        <label for="fromUnit">From:</label>
+        <select id="fromUnit">
+            <option value="">Select unit</option>
+            <option value="celsius">Celsius (°C)</option>
+            <option value="fahrenheit">Fahrenheit (°F)</option>
+            <option value="kelvin">Kelvin (K)</option>
+        </select>
+
+        <br><br>
+
+        <!-- To dropdown -->
+        <label for="toUnit">To:</label>
+        <select id="toUnit">
+            <option value="">Select unit</option>
+            <option value="celsius">Celsius (°C)</option>
+            <option value="fahrenheit">Fahrenheit (°F)</option>
+            <option value="kelvin">Kelvin (K)</option>
+        </select>
+
+        <br><br>
+
+        <button type="button" id="sub">Convert</button>
+
+        <p id="result">Result appears here</p>
+
+    </form>
+    <p id="end" style="font-size: 0.9em; color: gray;">
+  Converts temperature between Celsius and Fahrenheit using JavaScript.
+</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
